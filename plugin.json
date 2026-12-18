@@ -1,0 +1,17 @@
+{
+  "name": "sec-ssrf-webhook-url-fetcher",
+  "displayName": "Preventing Server-Side Request Forgery (SSRF) in URL Fetchers (Phòng chống Server-Side Request Forgery (SSRF) khi tải URL)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sec-ssrf-webhook-url-fetcher",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Preventing Server-Side Request Forgery (SSRF) in URL Fetchers | Phòng chống Server-Side Request Forgery (SSRF) khi tải URL - Gia cố HTTP client gọi ra ngoài, bộ gửi webhook",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sec-ssrf-webhook-url-fetcher (Phòng chống Server-Side Request Forgery (SSRF) khi tải URL) to my current task",
+    "Validate inputs and checklist for sec-ssrf-webhook-url-fetcher"
+  ]
+}
